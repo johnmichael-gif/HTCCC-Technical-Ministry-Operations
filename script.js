@@ -48,18 +48,37 @@ function resetModule(moduleId) {
   updateChecklistCounts();
 }
 
+
 function switchTab(tabId) {
+  // Update active navigation buttons
   document.querySelectorAll("nav [data-tab]").forEach(button => {
-    button.setAttribute("aria-pressed", String(button.dataset.tab === tabId));
+    button.setAttribute(
+      "aria-pressed",
+      String(button.dataset.tab === tabId)
+    );
   });
-  document.querySelectorAll("main > section").forEach(section => {
-    section.hidden = section.id !== tabId;
-  });
+
+  // Switch only between Sound System and Multimedia
+  const soundSection = document.getElementById("sound");
+  const mediaSection = document.getElementById("media");
+
+  if (soundSection) {
+    soundSection.hidden = tabId !== "sound";
+  }
+
+  if (mediaSection) {
+    mediaSection.hidden = tabId !== "media";
+  }
+
+  // Reports section remains visible.
 }
+
 
 document.querySelectorAll("nav [data-tab]").forEach(button => {
   button.addEventListener("click", () => switchTab(button.dataset.tab));
 });
+// Initialize default tab on page load
+switchTab("sound");
 
 document.addEventListener("change", event => {
   if (event.target.matches('input[type="checkbox"]')) updateChecklistCounts();
