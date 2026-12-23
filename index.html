@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#14213d">
+  <title>HTCCC Technical Ministry Operations</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <p class="eyebrow">HOLY TRINITY CHRISTIAN COMMUNITY CHURCH</p>
+    <h1>Technical Ministry Operations</h1>
+    <p class="header-subtitle">Sound System &amp; Multimedia Equipment</p>
+    <div class="clock-wrap">
+      <span class="clock-label">CURRENT DATE &amp; TIME</span>
+      <strong id="clock" aria-live="off">Loading date and time...</strong>
+    </div>
+    <nav aria-label="Main sections">
+      <button type="button" data-tab="sound" aria-pressed="true">Sound System</button>
+      <button type="button" data-tab="media" aria-pressed="false">Multimedia</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="sound" aria-labelledby="sound-title">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow dark">AUDIO MINISTRY</p>
+        <h2 id="sound-title">Sound System Checklist</h2>
+        <p class="muted">Inspect the equipment and complete the startup and shutdown procedures.</p>
+      </div>
+      <span class="section-tag">Mackie DL32S</span>
+    </div>
+
+    <div class="block">
+      <h3>Main Sound System <span class="count" data-count-for="mainInventory">0/7</span></h3>
+      <p class="block-note">Check each item during the equipment inspection.</p>
+      <div id="mainInventory" class="check-list">
+        <label><input type="checkbox"><span>Router switch / network access point</span></label>
+        <label><input type="checkbox"><span>Mackie DL32S digital mixer</span></label>
+        <label><input type="checkbox"><span>2 stage monitors</span></label>
+        <label><input type="checkbox"><span>2 main speakers</span></label>
+        <label><input type="checkbox"><span>2 subwoofers</span></label>
+        <label><input type="checkbox"><span>2 backfill speakers</span></label>
+        <label><input type="checkbox"><span>Bass amplifier</span></label>
+      </div>
+    </div>
+
+    <div class="block">
+      <h3>Startup Procedure <span class="count" data-count-for="startupList">0/7</span></h3>
+      <p class="block-note">Follow the sequence in order. Keep speakers OFF until the mixer is connected and checked.</p>
+      <div id="startupList" class="check-list">
+        <label><input type="checkbox"><span><b>Turn ON the router / Access Point.</b> Wait for the Wi-Fi network to become available.</span></label>
+        <label><input type="checkbox"><span><b>Plug in the Mackie DL32S mixer.</b> Allow it to boot completely. Keep all speakers OFF.</span></label>
+        <label><input type="checkbox"><span><b>Connect the tablet to the designated router Wi-Fi.</b> Select MACKIE 5G or MACKIE 2.4G, according to the church router setup.</span></label>
+        <label><input type="checkbox"><span><b>Open Master Fader 5.</b> Connect to the Mackie DL32S and wait for a stable connection.</span></label>
+        <label><input type="checkbox"><span><b>Check mixer outputs and mute them.</b> Check main LR, speaker feeds, routing and output levels before powering speakers.</span></label>
+        <label><input type="checkbox"><span><b>Turn ON the speakers and required amplifiers.</b> Main speakers, subwoofers, stage monitors and backfills.</span></label>
+        <label><input type="checkbox"><span><b>Perform the sound check.</b> Test microphones, instruments, IEM and Kuya Dhex's talkback. Unmute gradually.</span></label>
+      </div>
+      <div class="info-note"><b>Why connect the mixer first?</b> The tablet and mixer may not connect immediately. Confirm the connection and mute the relevant outputs before turning on the speakers. This helps prevent unexpected static, pops or loud signals from reaching the speakers.</div>
+    </div>
+
+    <div class="block">
+      <h3>Shutdown Procedure <span class="count" data-count-for="shutdownList">0/5</span></h3>
+      <p class="block-note">Follow the reverse order of startup.</p>
+      <div id="shutdownList" class="check-list">
+        <label><input type="checkbox"><span><b>Mute the main LR and relevant mixer outputs.</b> Stop playback and make sure no audio is being sent to the speakers.</span></label>
+        <label><input type="checkbox"><span><b>Turn OFF all speakers.</b> Main speakers, subwoofers, stage monitors and backfills.</span></label>
+        <label><input type="checkbox"><span><b>Turn OFF external amplifiers and related equipment,</b> as applicable.</span></label>
+        <label><input type="checkbox"><span><b>Turn OFF the router / Access Point.</b></span></label>
+        <label><input type="checkbox"><span><b>Unplug the Mackie DL32S mixer last.</b> Secure cables and equipment.</span></label>
+      </div>
+    </div>
+
+    <div class="guide-heading">
+      <p class="eyebrow dark">REFERENCE GUIDE · NO CHECKBOXES</p>
+      <h2>Sound System Technical Guide</h2>
+      <p class="muted">Detailed operating information, connection overview, and safety reminders for the HTCCC audio team.</p>
+    </div>
+
+    <article class="block guide-block">
+      <h3>D. In-Ear Monitor (IEM) System</h3>
+      <p class="guide-status"><strong>Current status:</strong> All existing IEM units are working.</p>
+      <ul class="guide-list">
+        <li>Check IEM transmitters and receivers before service.</li>
+        <li>Check batteries and power supplies.</li>
+        <li>Check wireless signal and frequency.</li>
+        <li>Check individual monitor mixes.</li>
+      </ul>
+      <div class="info-note"><strong>Missing equipment:</strong> Earphone for MAC – Not available.</div>
+    </article>
+
+    <article class="block guide-block">
+      <h3>E. Special Talkback Setup</h3>
+      <ul class="guide-list">
+        <li>Talkback microphone configured for Kuya Dhex.</li>
+        <li>Talkback routed to the designated IEM channel / mix.</li>
+        <li>Test talkback communication before service.</li>
+        <li>Ensure talkback is not accidentally routed to the main speakers.</li>
+      </ul>
+    </article>
+
+    <article class="block guide-block">
+      <h3>2. Sound System Connection Schematic</h3>
+      <p class="block-note">Simplified logical connections only; these are not exact cable or output assignments.</p>
+      <div class="signal-flow" aria-label="Network router connects by Wi-Fi to tablet running Master Fader 5, which controls the Mackie DL32S mixer. The mixer feeds the speaker outputs.">
+        <div class="signal-node"><strong>NETWORK ROUTER</strong><span> </div>Access Point / Wi-Fi Network</span></div>
+        <div class="signal-arrow">Wi-Fi connection ↓</div>
+        <div class="signal-node"><strong>TABLET</strong><span></div>Master Fader 5 App</span></div>
+        <div class="signal-arrow">Control connection ↓</div>
+        <div class="signal-node signal-primary"><strong>MACKIE DL32S DIGITAL MIXER</strong><span></div>Audio Mixing and Processing</span></div>
+        <div class="signal-arrow">Audio outputs ↓</div>
+        <div class="signal-outputs">
+          <div>2 Main Speakers</div><div>2 Subwoofers</div><div>2 Stage Monitors</div><div>2 Backfills</div>
+        </div>
+      </div>
+      <p class="small-note">All speaker outputs are connected to their assigned mixer outputs and amplifiers, as applicable.</p>
+      <h4 class="guide-subtitle">Instrument Input Connections</h4>
+      <div class="instrument-flow"><strong>INSTRUMENTS</strong><span>→</span><strong>DI BOX</strong><span>→</span><strong>MIXER</strong></div>
+      <ul class="guide-list two-column">
+        <li>Main Keyboard → DI Box</li><li>Second Keyboard → DI Box</li>
+        <li>Acoustic Guitar → DI Box</li><li>Electric Guitar → DI Box</li>
+        <li>Electric Drums → DI Box</li><li>Bass Guitar → DI Box</li>
+        <li>Extra Instrument → Spare DI Box</li>
+      </ul>
+    </article>
+
+    <article class="block guide-block">
+      <h3>3. How to Turn ON the HTCCC Sound System</h3>
+      <p class="info-note"><strong>IMPORTANT:</strong> Always establish the mixer connection before turning on the speakers.</p>
+      <div class="guide-step"><h4>STEP 1 – Turn ON the Router Switch</h4><ul><li>Turn on the router's power switch.</li><li>Wait until the Wi-Fi network becomes available.</li><li>The router is configured as an Access Point (AP).</li></ul><p><strong>What is Access Point mode?</strong> The router provides a dedicated Wi-Fi network so the tablet can communicate with the Mackie DL32S mixer over the local network. It extends wireless coverage and provides a more reliable connection than relying on the mixer's default Wi-Fi alone.</p></div>
+      <div class="guide-step"><h4>STEP 2 – Plug in the Mackie DL32S Mixer</h4><ul><li>Connect the mixer to its power supply.</li><li>Do not turn on the speakers yet.</li><li>Allow the mixer to boot up completely.</li></ul></div>
+      <div class="guide-step"><h4>STEP 3 – Connect the Tablet to the Mixer</h4><ol><li>Open the tablet's Wi-Fi settings.</li><li>Connect to the router's designated Wi-Fi network.</li><li>The network name may be <strong>MACKIE 5G</strong> or <strong>MACKIE 2.4G</strong>, depending on the selected band.</li><li>Open the <strong>Master Fader 5</strong> application.</li><li>Find and connect to the Mackie DL32S mixer.</li><li>Wait until the mixer is detected and connected.</li></ol><p><strong>Remember:</strong> The mixer has its own default Wi-Fi network named <strong>MACKIE DL32S</strong>. Its wireless range is limited; the external router provides better wireless coverage.</p></div>
+      <div class="guide-step"><h4>STEP 4 – Check the Mixer Before Turning ON Speakers</h4><ul><li>Confirm that Master Fader 5 is connected.</li><li>Check the main LR output.</li><li>Mute the main LR output and relevant speaker feeds before powering speakers.</li><li>Check for unexpected signal, noise, or static.</li><li>Confirm the correct routing and mute status.</li></ul><p><strong>Why?</strong> Sometimes the tablet and mixer do not connect immediately. If the speakers are already ON, unexpected noise, static, or connection-related audio can reach them. Connecting first allows the operator to check the system and keep potentially noisy outputs muted.</p></div>
+      <div class="guide-step"><h4>STEP 5 – Turn ON the Speakers</h4><p>Once the mixer connection is stable and the outputs are checked:</p><ul><li>Turn ON the main speakers.</li><li>Turn ON the subwoofers.</li><li>Turn ON the stage monitors.</li><li>Turn ON the backfill speakers.</li><li>Turn ON any required external amplifiers.</li></ul><p><strong>Important:</strong> Keep the relevant outputs muted while the speakers power up. Unmute gradually after confirming that everything is stable.</p></div>
+      <div class="guide-step"><h4>STEP 6 – Final Sound Check</h4><ul><li>Test each microphone and instrument.</li><li>Check all DI boxes.</li><li>Test stage monitors and IEM mixes.</li><li>Test Kuya Dhex's talkback.</li><li>Check the main speakers, subs, and backfills.</li><li>Slowly unmute and adjust levels.</li></ul></div>
+    </article>
+
+    <article class="block guide-block">
+      <h3>4. Why Must the Speakers Be Turned ON Last?</h3>
+      <p>The main reason is to prevent unwanted sound from reaching the speakers during mixer startup and connection.</p>
+      <p><strong>Possible problems include:</strong></p>
+      <ul class="guide-list"><li>Static noise.</li><li>Sudden audio pops.</li><li>Unexpected signal.</li><li>Incorrect routing or output levels.</li><li>Unintended loud sound when reconnecting the tablet.</li></ul>
+      <div class="signal-rule"><strong>Mixer first</strong><span>→</span><strong>Connect tablet</strong><span>→</span><strong>Check and mute outputs</strong><span>→</span><strong>Speakers last</strong></div>
+      <p class="small-note">This is a standard audio-system startup practice.</p>
+    </article>
+
+    <article class="block guide-block">
+      <h3>5. How to Turn OFF the HTCCC Sound System</h3>
+      <p class="info-note"><strong>Remember:</strong> Shutdown is the reverse of startup. Turn OFF the equipment that was turned ON last.</p>
+      <div class="guide-step"><h4>STEP 1 – Mute the Mixer Outputs</h4><p>Mute the main LR and relevant outputs before shutting down the speakers. Stop playback and ensure no audio is being sent.</p></div>
+      <div class="guide-step"><h4>STEP 2 – Turn OFF All Speakers</h4><ul><li>2 Main Speakers</li><li>2 Subwoofers</li><li>2 Stage Monitors</li><li>2 Backfill Speakers</li></ul><p>Turn off any external amplifiers as well.</p></div>
+      <div class="guide-step"><h4>STEP 3 – Turn OFF the Router</h4><p>Switch off the external router / Access Point after the speakers are completely off.</p></div>
+      <div class="guide-step"><h4>STEP 4 – Unplug the Mackie DL32S Mixer</h4><p>Disconnect the mixer from its power supply last.</p></div>
+      <p class="small-note"><strong>Note:</strong> If other equipment such as wireless IEM transmitters, instrument amplifiers, or processors has its own power switch, follow its appropriate shutdown procedure too.</p>
+    </article>
+
+    <article class="block guide-block reminders-block">
+      <h3>7. Important Reminders for HTCCC Audio Team</h3>
+      <ol class="reminder-list">
+        <li>Never turn ON the speakers before the mixer is connected and checked.</li>
+        <li>Always use the designated router Wi-Fi for Master Fader 5.</li>
+        <li>Do not randomly change the router's network settings.</li>
+        <li>Keep the mixer outputs muted while powering speakers.</li>
+        <li>Always check DI boxes and instrument connections.</li>
+        <li>Never disconnect audio cables while the system is operating at high volume.</li>
+        <li>Check IEM functionality before the worship service.</li>
+        <li>Report damaged or missing equipment immediately.</li>
+        <li>Keep the mixer, router, and all audio equipment properly secured.</li>
+        <li>Only authorized audio team members should change system routing and network settings.</li>
+      </ol>
+    </article>
+
+    <div class="block pdf-identification">
+      <h3>PDF Identification</h3>
+      <label class="field-label" for="soundCheckedBy">Checked by (Full Name)</label>
+      <input type="text" id="soundCheckedBy" class="text-input" placeholder="Enter the name of the person who checked the system" autocomplete="name">
+      <p class="small-note">The name entered here will appear in the generated Sound System PDF.</p>
+    </div>
+
+    <div class="action-bar">
+      <div>
+        <h3>Sound System PDF Report</h3>
+        <p class="muted">Includes the main equipment checklist, startup, shutdown and any issue reports.</p>
+      </div>
+      <button type="button" class="primary-button pdf-button" data-pdf="sound">Generate Sound System PDF</button>
+    </div>
+  </section>
+
+  <section id="media" hidden aria-labelledby="media-title">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow dark">MULTIMEDIA MINISTRY</p>
+        <h2 id="media-title">Multimedia Equipment Inventory</h2>
+        <p class="muted">Reference inventory only. This section has no routine checklist.</p>
+      </div>
+      <span class="section-tag">Production</span>
+    </div>
+
+    <div class="block">
+      <h3>Computer &amp; Audio Equipment</h3>
+      <ul class="inventory-list" id="mediaComputer">
+        <li><span>Church laptop</span><span class="status status-warning">SSD upgrade needed</span></li>
+        <li><span>SSL audio interface</span></li>
+        <li><span>Headamp / headphone amplifier</span></li>
+        <li><span>1 monitor</span></li>
+        <li><span>Tablet for mixer control</span></li>
+      </ul>
+    </div>
+    <div class="block">
+      <h3>Camera &amp; Production Equipment</h3>
+      <ul class="inventory-list" id="mediaCamera">
+        <li><span>Camera switcher and control</span></li>
+        <li><span>Sony camera</span></li>
+        <li><span>PTZ camera</span></li>
+      </ul>
+    </div>
+    <div class="block">
+      <h3>Accessories &amp; Workstation</h3>
+      <ul class="inventory-list" id="mediaAccessories">
+        <li><span>Laptop stand with exhaust / cooling fan</span></li>
+        <li><span>Mouse pad</span></li>
+        <li><span>Adapter</span></li>
+        <li><span>HDMI cable</span></li>
+      </ul>
+    </div>
+    <div class="info-note"><b>Upgrade note:</b> The church laptop needs an SSD upgrade. Confirm the laptop's compatible SSD type and desired capacity before purchasing.</div>
+    <div class="action-bar">
+      <div>
+        <h3>Multimedia PDF Report</h3>
+        <p class="muted">Includes the multimedia inventory and any issue reports. No equipment checkboxes are used here.</p>
+      </div>
+      <button type="button" class="primary-button pdf-button" data-pdf="media">Generate Multimedia PDF</button>
+    </div>
+  </section>
+
+  <section id="reports" class="report-section" aria-labelledby="reports-title">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow dark">EQUIPMENT MONITORING</p>
+        <h2 id="reports-title">Missing / Damaged Equipment Report</h2>
+        <p class="muted">Record any missing or damaged equipment. Reports will be included in the generated PDF.</p>
+      </div>
+      <span class="section-tag">Incident report</span>
+    </div>
+
+    <form id="reportForm" class="report-form">
+      <div class="form-grid">
+        <label class="field">Ministry
+          <select id="reportModule" required>
+            <option value="Sound System">Sound System</option>
+            <option value="Multimedia">Multimedia</option>
+          </select>
+        </label>
+        <label class="field">Equipment
+          <input id="reportEquipment" type="text" maxlength="100" placeholder="e.g. Main speaker, Sony camera" required>
+        </label>
+        <label class="field">Report type
+          <select id="reportType" required>
+            <option value="Damaged">Damaged</option>
+            <option value="Missing">Missing</option>
+          </select>
+        </label>
+        <label class="field">Date &amp; time found
+          <input id="reportDate" type="text" readonly>
+        </label>
+        <label class="field full">Description / Details
+          <textarea id="reportDetails" rows="3" maxlength="500" placeholder="Describe the damage, last known location, or other important details..." required></textarea>
+        </label>
+        <label class="field">Reported by
+          <input id="reportBy" type="text" maxlength="80" placeholder="Name of audio / multimedia operator">
+        </label>
+      </div>
+      <button type="submit" class="primary-button">Add Equipment Report</button>
+    </form>
+
+    <div class="report-list-heading">
+      <h3>Recorded Reports <span id="reportCount" class="count-inline">0</span></h3>
+      <button type="button" class="text-button" id="clearReports">Clear reports</button>
+    </div>
+    <div id="reportList" class="report-list">
+      <p class="empty-state">No missing or damaged equipment reports have been added.</p>
+    </div>
+    <p class="small-note">Reports are kept in this browser while the page remains available. Download the PDF to keep a permanent copy. This version does not yet sync reports between devices.</p>
+  </section>
+</main>
+
+<footer>“Let all things be done decently and in order.” <span>1 Corinthians 14:40 (KJV)</span></footer>
+
+<dialog id="ask">
+  <div class="dialog-icon">✓</div>
+  <h2>PDF Generated</h2>
+  <p>Your PDF report has been downloaded.</p>
+  <p id="resetQuestion">Do you want to reset this module's checklist for the next service?</p>
+  <form method="dialog" class="dialog-actions">
+    <button value="yes" class="primary-button">Yes, reset checklist</button>
+    <button value="no" class="secondary-button" autofocus>Keep checks</button>
+  </form>
+</dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
