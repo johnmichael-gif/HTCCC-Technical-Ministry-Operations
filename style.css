@@ -128,3 +128,8 @@ dialog p{color:var(--muted)}
   outline: 2px solid #0b7a75;
   outline-offset: 2px;
 }
+
+/* Ensure hidden sections stay hidden during tab switching */
+[hidden] {
+  display: none !important;
+}
